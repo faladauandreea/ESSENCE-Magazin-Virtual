@@ -1,0 +1,6 @@
+/config/stripe_config.php
+/config/email_config.php
+/vendor/
+.env
+*.log
+/test_email.php
